@@ -1,0 +1,132 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Gehitu AdGuard Home instantzia bat",
+        "data": {
+          "name": "Instantziaren izena",
+          "url": "URLa",
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza",
+          "verify_ssl": "Egiaztatu ziurtagiria"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Berriro autentifikatzea",
+        "description": "Sartu AdGuard Home-rako kredentzial berriak.",
+        "data": {
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza"
+        }
+      },
+      "reconfigure": {
+        "title": "Berriro konfiguratu AdGuard Home",
+        "data": {
+          "url": "URLa",
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza",
+          "verify_ssl": "Egiaztatu ziurtagiria"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da AdGuard Home-ra konektatu",
+      "invalid_auth": "Kredentzial baliogabeak",
+      "unknown": "Ustekabeko errorea"
+    },
+    "abort": {
+      "already_configured": "AdGuard Home instantzia hau dagoeneko konfiguratuta dago",
+      "reauth_successful": "Berriro autentifikatu da",
+      "reconfigure_successful": "Berriro konfiguratu da"
+    }
+  },
+  "exceptions": {
+    "client_not_found": {
+      "message": "Bezeroa ez da aurkitu AdGuard Home-n"
+    },
+    "auth_failed": {
+      "message": "AdGuard-ek autentifikazioa baztertu du"
+    },
+    "write_failed": {
+      "message": "Ezin izan da AdGuard Home-n idatzi"
+    },
+    "invalid_device": {
+      "message": "AdGuard Clients gailu baliogabea"
+    },
+    "unknown_service": {
+      "message": "Zerbitzu ezezagunak: {services}"
+    },
+    "conflicting_services": {
+      "message": "Aldi berean blokeatzeko eta desblokeatzeko adierazitako zerbitzuak: {services}"
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtering": {
+        "name": "Iragazketa"
+      },
+      "parental": {
+        "name": "Guraso-kontrola"
+      },
+      "safebrowsing": {
+        "name": "Nabigazio segurua"
+      },
+      "safe_search": {
+        "name": "Bilaketa segurua"
+      },
+      "use_global_settings": {
+        "name": "Erabili ezarpen orokorrak"
+      },
+      "use_global_blocked_services": {
+        "name": "Erabili maila globalean blokeatutako zerbitzuak"
+      },
+      "blocked_service": {
+        "name": "Blokeatu {service}"
+      }
+    },
+    "sensor": {
+      "blocked_services": {
+        "name": "Blokeatutako zerbitzuak"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Konektatuta"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Aukerak",
+        "data": {
+          "services": "Etengailu gisa erakutsitako zerbitzuak",
+          "scan_interval": "Eguneratze-tartea (s)"
+        }
+      }
+    },
+    "abort": {
+      "not_loaded": "Integrazioak kargatuta egon behar du aukerak aldatzeko"
+    }
+  },
+  "services": {
+    "set_blocked_services": {
+      "name": "Ezarri blokeatutako zerbitzuak",
+      "description": "AdGuard bezero baten zerbitzuak blokeatzen edo desblokeatzen ditu idazketa bakarrean.",
+      "fields": {
+        "device_id": {
+          "name": "Bezeroa",
+          "description": "Aldatu beharreko AdGuard Clients gailua."
+        },
+        "block": {
+          "name": "Blokeatu beharreko zerbitzuak",
+          "description": "Blokeatu beharreko zerbitzuen IDak (adib. youtube)."
+        },
+        "unblock": {
+          "name": "Desblokeatu beharreko zerbitzuak",
+          "description": "Desblokeatu beharreko zerbitzuen IDak."
+        }
+      }
+    }
+  }
+}
