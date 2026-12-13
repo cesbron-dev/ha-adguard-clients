@@ -1,0 +1,132 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Añadir una instancia de AdGuard Home",
+        "data": {
+          "name": "Nombre de la instancia",
+          "url": "URL",
+          "username": "Nombre de usuario",
+          "password": "Contraseña",
+          "verify_ssl": "Verificar el certificado"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Reautenticación",
+        "description": "Introduce las nuevas credenciales de AdGuard Home.",
+        "data": {
+          "username": "Nombre de usuario",
+          "password": "Contraseña"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurar AdGuard Home",
+        "data": {
+          "url": "URL",
+          "username": "Nombre de usuario",
+          "password": "Contraseña",
+          "verify_ssl": "Verificar el certificado"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar a AdGuard Home",
+      "invalid_auth": "Credenciales no válidas",
+      "unknown": "Error inesperado"
+    },
+    "abort": {
+      "already_configured": "Esta instancia de AdGuard Home ya está configurada",
+      "reauth_successful": "La reautenticación se ha realizado correctamente",
+      "reconfigure_successful": "La reconfiguración se ha realizado correctamente"
+    }
+  },
+  "exceptions": {
+    "client_not_found": {
+      "message": "No se ha encontrado el cliente en AdGuard Home"
+    },
+    "auth_failed": {
+      "message": "AdGuard ha rechazado la autenticación"
+    },
+    "write_failed": {
+      "message": "No se ha podido escribir en AdGuard Home"
+    },
+    "invalid_device": {
+      "message": "Dispositivo de AdGuard Clients no válido"
+    },
+    "unknown_service": {
+      "message": "Servicios desconocidos: {services}"
+    },
+    "conflicting_services": {
+      "message": "Servicios indicados para bloquear y desbloquear a la vez: {services}"
+    }
+  },
+  "entity": {
+    "switch": {
+      "filtering": {
+        "name": "Filtrado"
+      },
+      "parental": {
+        "name": "Control parental"
+      },
+      "safebrowsing": {
+        "name": "Navegación segura"
+      },
+      "safe_search": {
+        "name": "Búsqueda segura"
+      },
+      "use_global_settings": {
+        "name": "Usar los ajustes globales"
+      },
+      "use_global_blocked_services": {
+        "name": "Usar los servicios bloqueados globalmente"
+      },
+      "blocked_service": {
+        "name": "Bloquear {service}"
+      }
+    },
+    "sensor": {
+      "blocked_services": {
+        "name": "Servicios bloqueados"
+      }
+    },
+    "binary_sensor": {
+      "connected": {
+        "name": "Conectado"
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opciones",
+        "data": {
+          "services": "Servicios expuestos como interruptores",
+          "scan_interval": "Intervalo de actualización (s)"
+        }
+      }
+    },
+    "abort": {
+      "not_loaded": "La integración debe estar cargada para cambiar sus opciones"
+    }
+  },
+  "services": {
+    "set_blocked_services": {
+      "name": "Establecer servicios bloqueados",
+      "description": "Bloquea o desbloquea servicios de un cliente de AdGuard en una sola escritura.",
+      "fields": {
+        "device_id": {
+          "name": "Cliente",
+          "description": "Dispositivo de AdGuard Clients que se va a modificar."
+        },
+        "block": {
+          "name": "Servicios que bloquear",
+          "description": "ID de los servicios que bloquear (p. ej. youtube)."
+        },
+        "unblock": {
+          "name": "Servicios que desbloquear",
+          "description": "ID de los servicios que desbloquear."
+        }
+      }
+    }
+  }
+}
